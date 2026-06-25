@@ -12,7 +12,3 @@
 4. Installed the Claude Code and Codex extensions within Cursor.
 5. Cloned the repository into Cursor and synced the workspace.
 
-## Issues Encountered and Solutions
-* **Issue:** I wanted to complete this entire setup process using only my mobile device for ease of use.
-* **Solution:** I realized that Cursor IDE is a desktop-only environment and cannot be installed on a smartphone. To solve this, I split my workflow: I handled the GitHub repository creation, README drafting, and initial commits on my mobile browser, and then shifted to my laptop/PC solely for the software installation and local environment setup.
-* 
